@@ -1,0 +1,12 @@
+### Here is the Resume:
+
+{{resume}}
+
+---
+
+### Here is the Job Post:
+
+Title of the Job: {{job_title}}
+
+{{job_post}}    
+
